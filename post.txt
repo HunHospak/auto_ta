@@ -1,8 +1,8 @@
-Technical levels — 2026-12-16
-▼ $SPY 696.15  S 686.75 / R 775.64  RSI 38.8
-▼ $QQQ 638.94  S 606.23 / R 727.95  RSI 51.8
-▼ $IWM 258.54  S 255.28 / R 285.01  RSI 36.2
-• $AAPL 326.57  S 323.2 / R 360.83  RSI 21.7
-▼ $MSFT 422.29  S 418.67 / R 558.07  RSI 23.9
-▼ $NVDA 123.28  S 118.25 / R 221.84  RSI 27.9
+Technical levels — 2026-12-18
+• $SPY 727.39  S 686.75 / R 775.64  RSI 47.4
+• $QQQ 677.9  S 606.23 / R 726.14  RSI 56.4
+▼ $IWM 266.81  S 255.28 / R 285.01  RSI 42.3
+• $AAPL 337.76  S 323.2 / R 360.83  RSI 35.2
+• $MSFT 452.15  S 418.67 / R 558.07  RSI 38.4
+• $NVDA 141.22  S 118.25 / R 219.64  RSI 42.4
 Levels, not signals · not investment advice · arkenlabs.eu
