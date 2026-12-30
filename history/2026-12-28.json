@@ -1,12 +1,12 @@
 {
   "service": "auto_ta",
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T04:02:28+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-30T02:17:54+00:00",
+  "status": "active",
   "ttl_hours": 30,
   "data": {
     "as_of": "2026-12-28",
-    "count": 9,
+    "count": 10,
     "tickers": [
       {
         "ticker": "SPY",
@@ -205,6 +205,34 @@
         "as_of": "2026-12-28"
       },
       {
+        "ticker": "META",
+        "last": 729.11,
+        "trend": "uptrend",
+        "rsi": 72.1,
+        "support": 558.25,
+        "resistance": 744.64,
+        "swing_high": 770.68,
+        "swing_low": 558.25,
+        "pivots": {
+          "p": 737.01,
+          "r1": 744.52,
+          "s1": 729.39,
+          "r2": 752.14,
+          "s2": 721.88
+        },
+        "fib": {
+          "0.236": 720.55,
+          "0.382": 689.53,
+          "0.5": 664.47,
+          "0.618": 639.4,
+          "0.786": 603.71
+        },
+        "sma20": 676.8425,
+        "sma50": 648.3597,
+        "sma200": 629.1683,
+        "as_of": "2026-12-28"
+      },
+      {
         "ticker": "GOOGL",
         "last": 290.16,
         "trend": "sideways",
@@ -262,6 +290,5 @@
       }
     ],
     "disclaimer": "Technical levels from price data, not signals to buy or sell."
-  },
-  "notes": "1 tickers lacked usable OHLC bars for 2026-12-28."
+  }
 }
